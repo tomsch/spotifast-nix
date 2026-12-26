@@ -24,24 +24,24 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "spotifast";
-  version = "0.18.0";
+  version = "0.19.0";
 
   src = fetchFromGitHub {
     owner = "crmne";
     repo = "spotifast";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-SdL9Xe222B58LsA04ublFmwsIb9i7ESUJhZL4xml0Es=";
+    hash = "sha256-p8uAcJw+/13egV5yb4oBRwyuCV8/wIYSEQRGfwCGaP4=";
   };
 
   cargoLock = {
     lockFile = ./Cargo.lock;
     outputHashes = {
       "cpal-0.18.2" = "sha256-ntJYSSipB0YyIpZ+zsJi0LXwtYcuBZbJHrZtGD5r4iw=";
-      "dpi-0.1.1" = "sha256-ZA/LfE+WXKioo6NFQ/5Uh+saNw44/WI3FzYUXnswHjo=";
-      "ecolor-0.38.0" = "sha256-0w/jc+bFW3eNhJ0mvtil5IE5zd9yVxryTxPpb6EcWzQ=";
-      "fastframe-audio-0.19.0" = "sha256-VamQJJF6XXPNMmrguIBI0Bw/ywY1Rj3X8VIk5c0fyvE=";
+      "dpi-0.1.1" = "sha256-5b8ZPg+yftJwsJ+xkAfLbfv3gSYrcUVnrp9FBj+UtF8=";
+      "ecolor-0.38.0" = "sha256-9szDrFneJbefrg7zbL3NiwV/qr45Bis4V6Qr5dsCAzg=";
+      "fastframe-audio-0.19.1" = "sha256-AJxQj9GTyOZm4OR7oK1omfdsN8NIcPaV4ZQt7QKDBg4=";
       "hyper-proxy2-0.1.0" = "sha256-eyTslearajU7p/BfcSDByf/KbCeu+09WPwoJNr/7x6M=";
-      "librespot-audio-0.8.0" = "sha256-ULDpXM2YgcHyN8l2o95a62G11LuZtdoKtDd2hskto3w=";
+      "librespot-audio-0.8.0" = "sha256-Ld3sz4RKWt+xs7+bip7g89DMt6mOEQAD5DHaqb890VY=";
       "projectm-sys-1.2.3" = "sha256-en0QJbg2oshnM5dfhGHVEJd9ibaIGWzIQjNNR25dhDs=";
     };
   };
